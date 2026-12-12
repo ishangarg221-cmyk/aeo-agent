@@ -3,107 +3,51 @@
   "domain": "artificialjewellers.com",
   "base": "https://artificialjewellers.com",
   "mode": "daily",
-  "generated": "11 Dec 2026, 19:55 UTC",
-  "sitemap_total": 69,
+  "generated": "12 Dec 2026, 18:41 UTC",
+  "sitemap_total": 1,
   "audited": 2,
-  "avg_score": 59,
+  "avg_score": null,
   "domain_sections": {
     "Crawlability (AI bots)": {
-      "score": 20,
+      "score": 14,
       "max": 20,
       "findings": [
-        "AI crawlers are allowed by robots.txt."
+        "No robots.txt found (crawlers allowed by default \u2014 OK, but you have no control)."
       ],
-      "fixes": []
-    },
-    "llms.txt": {
-      "score": 10,
-      "max": 10,
-      "findings": [
-        "/llms.txt present and structured (8 links)."
-      ],
-      "fixes": []
-    }
-  },
-  "sitewide_issues": [
-    {
-      "issue": "Add missing high-value schema: Organization, Product, FAQPage, BreadcrumbList",
-      "sev": "HIGH",
-      "count": 2
-    },
-    {
-      "issue": "Add question-style headings + a 40-60 word direct answer immediately under each",
-      "sev": "HIGH",
-      "count": 2
-    },
-    {
-      "issue": "Low text-to-code ratio \u2014 thin extractable content relative to markup",
-      "sev": "HIGH",
-      "count": 2
-    },
-    {
-      "issue": "Add Organization schema with sameAs links to your social/marketplace profiles \u2014 ",
-      "sev": "HIGH",
-      "count": 2
-    },
-    {
-      "issue": "Write a 50-165 char meta description stating what the page factually is",
-      "sev": "MEDIUM",
-      "count": 1
-    }
-  ],
-  "pages": [
-    {
-      "url": "https://artificialjewellers.com/",
-      "score": 61,
-      "grade": "C \u2014 visible but leaking citations",
-      "ranked_fixes": [
-        [
-          "HIGH",
-          "Add missing high-value schema: Organization, Product, FAQPage, BreadcrumbList. FAQPage in particular feeds AI Overviews and Perplexity direct answers."
-        ],
-        [
-          "HIGH",
-          "Add question-style headings + a 40-60 word direct answer immediately under each. This 'answer block' pattern is the single most-cited structure in AEO research."
-        ],
-        [
-          "HIGH",
-          "Low text-to-code ratio \u2014 thin extractable content relative to markup. Increase substantive on-page copy."
-        ],
-        [
-          "HIGH",
-          "Add Organization schema with sameAs links to your social/marketplace profiles \u2014 this is how AI engines confirm you're a real, consistent entity."
-        ]
-      ],
-      "type": "home"
-    },
-    {
-      "url": "https://artificialjewellers.com/collections/all",
-      "score": 57,
-      "grade": "C \u2014 visible but leaking citations",
-      "ranked_fixes": [
-        [
-          "HIGH",
-          "Add missing high-value schema: Organization, Product, FAQPage, BreadcrumbList. FAQPage in particular feeds AI Overviews and Perplexity direct answers."
-        ],
-        [
-          "HIGH",
-          "Add question-style headings + a 40-60 word direct answer immediately under each. This 'answer block' pattern is the single most-cited structure in AEO research."
-        ],
-        [
-          "HIGH",
-          "Low text-to-code ratio \u2014 thin extractable content relative to markup. Increase substantive on-page copy."
-        ],
-        [
-          "HIGH",
-          "Add Organization schema with sameAs links to your social/marketplace profiles \u2014 this is how AI engines confirm you're a real, consistent entity."
-        ],
+      "fixes": [
         [
           "MEDIUM",
-          "Write a 50-165 char meta description stating what the page factually is."
+          "Add a robots.txt that explicitly ALLOWs AI bots (GPTBot, PerplexityBot, ClaudeBot, Google-Extended) so you control access on record."
         ]
+      ]
+    },
+    "llms.txt": {
+      "score": 0,
+      "max": 10,
+      "findings": [
+        "No /llms.txt \u2014 AI engines have no curated map of your key pages."
       ],
+      "fixes": [
+        [
+          "HIGH",
+          "Publish /llms.txt: a markdown index of your most important pages (products, about, FAQ, policies) with 1-line descriptions. This is one of the highest-leverage low-effort AEO wins."
+        ]
+      ]
+    }
+  },
+  "sitewide_issues": [],
+  "pages": [
+    {
+      "url": "https://artificialjewellers.com/collections/all",
+      "score": null,
+      "error": "403",
       "type": "collection"
+    },
+    {
+      "url": "https://artificialjewellers.com/",
+      "score": null,
+      "error": "403",
+      "type": "home"
     }
   ]
 }
