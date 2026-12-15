@@ -3,17 +3,17 @@
   "domain": "artificialjewellers.com",
   "property": "sc-domain:artificialjewellers.com",
   "mode": "api",
-  "generated": "12 Dec 2026, 18:41 UTC",
+  "generated": "15 Dec 2026, 23:38 UTC",
   "totals": {
-    "clicks": 4,
-    "impressions": 547
+    "clicks": 5,
+    "impressions": 538
   },
   "top_pages": [
     {
       "page": "https://artificialjewellers.com/",
-      "clicks": 3,
-      "impressions": 67,
-      "ctr": 4.48,
+      "clicks": 4,
+      "impressions": 65,
+      "ctr": 6.15,
       "position": 7.6
     },
     {
@@ -26,9 +26,9 @@
     {
       "page": "https://artificialjewellers.com/blogs/notes-from-alankar/why-your-jewellery-tarnishes-and-exactly-how-to-stop-it",
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 35,
       "ctr": 0,
-      "position": 7.9
+      "position": 8.5
     },
     {
       "page": "https://artificialjewellers.com/collections/all",
@@ -40,30 +40,30 @@
     {
       "page": "https://artificialjewellers.com/collections/necklaces",
       "clicks": 0,
-      "impressions": 231,
+      "impressions": 252,
       "ctr": 0,
-      "position": 37.3
+      "position": 37.2
     },
     {
       "page": "https://artificialjewellers.com/pages/refund-policy",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 12.8
+      "position": 8
     },
     {
       "page": "https://artificialjewellers.com/pages/shipping-policy",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
       "position": 10
     },
     {
       "page": "https://artificialjewellers.com/products/aurelia-radiance-pendant-set",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 38
+      "position": 43
     },
     {
       "page": "https://artificialjewellers.com/products/celestia-bloom-pendant-set",
@@ -82,46 +82,46 @@
     {
       "page": "https://artificialjewellers.com/products/emerelle-pearl-floral-bangles",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
-      "position": 22.3
+      "position": 43
     },
     {
       "page": "https://artificialjewellers.com/products/esmera-pendant-set",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 26
+      "position": 32.7
     },
     {
       "page": "https://artificialjewellers.com/products/motiya-pearl-bangle-set",
       "clicks": 0,
       "impressions": 18,
       "ctr": 0,
-      "position": 18.4
+      "position": 18.5
     },
     {
       "page": "https://artificialjewellers.com/products/noorika-traditional-jhumka-earrings",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 21,
       "ctr": 0,
-      "position": 10.3
+      "position": 10.5
     },
     {
       "page": "https://artificialjewellers.com/products/pearl-ruby-pink-gold-bangles-set",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
-      "position": 12.2
+      "position": 19.5
     }
   ],
   "top_queries": [
     {
       "query": "myna jewellery",
-      "clicks": 2,
-      "impressions": 12,
-      "ctr": 16.67,
-      "position": 3.8
+      "clicks": 3,
+      "impressions": 14,
+      "ctr": 21.43,
+      "position": 3.7
     },
     {
       "query": "show me some designs",
@@ -166,20 +166,6 @@
       "position": 47
     },
     {
-      "query": "artificial jewellery store",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 10
-    },
-    {
-      "query": "artificial jewelry",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 42.6
-    },
-    {
       "query": "artificial jewels",
       "clicks": 0,
       "impressions": 2,
@@ -196,16 +182,16 @@
     {
       "query": "artificial necklace",
       "clicks": 0,
-      "impressions": 75,
+      "impressions": 78,
       "ctr": 0,
-      "position": 45.2
+      "position": 44.8
     },
     {
       "query": "artificial necklace design",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 47.5
+      "position": 46
     },
     {
       "query": "artificial necklace designs",
@@ -217,16 +203,16 @@
     {
       "query": "artificial necklace sets",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 19,
       "ctr": 0,
-      "position": 41.2
+      "position": 41.7
     },
     {
       "query": "artificial necklace sets online",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0,
-      "position": 44.5
+      "position": 44.6
     },
     {
       "query": "artificial necklaces",
@@ -238,9 +224,9 @@
     {
       "query": "artificial necklaces set",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
-      "position": 25.9
+      "position": 26.8
     },
     {
       "query": "artificial ornaments online",
@@ -255,18 +241,39 @@
       "impressions": 1,
       "ctr": 0,
       "position": 2
+    },
+    {
+      "query": "artificial pendant",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 15
+    },
+    {
+      "query": "artificial pendant design",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 68.5
     }
   ],
   "countries": [
     {
       "country": "ind",
       "clicks": 3,
-      "impressions": 365,
-      "ctr": 0.82,
-      "position": 25.1
+      "impressions": 361,
+      "ctr": 0.83,
+      "position": 25.6
     },
     {
       "country": "aus",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 20.0,
+      "position": 5.8
+    },
+    {
+      "country": "gbr",
       "clicks": 1,
       "impressions": 6,
       "ctr": 16.67,
@@ -280,13 +287,6 @@
       "position": 7
     },
     {
-      "country": "alb",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
       "country": "are",
       "clicks": 0,
       "impressions": 2,
@@ -296,9 +296,9 @@
     {
       "country": "arg",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 8,
       "ctr": 0,
-      "position": 40.2
+      "position": 35.4
     },
     {
       "country": "aze",
@@ -317,9 +317,9 @@
     {
       "country": "bgd",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 25
+      "position": 30.5
     },
     {
       "country": "blr",
@@ -331,9 +331,9 @@
     {
       "country": "bra",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 14,
       "ctr": 0,
-      "position": 34.9
+      "position": 38.6
     },
     {
       "country": "brn",
@@ -345,9 +345,9 @@
     {
       "country": "can",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 12.7
+      "position": 14.4
     },
     {
       "country": "chl",
@@ -367,18 +367,18 @@
   "top_country": {
     "country": "ind",
     "clicks": 3,
-    "impressions": 365,
-    "ctr": 0.82,
-    "position": 25.1
+    "impressions": 361,
+    "ctr": 0.83,
+    "position": 25.6
   },
   "opportunities": {
     "low_ctr_pages": [
       {
         "page": "https://artificialjewellers.com/products/pearlora-bangles",
         "clicks": 0,
-        "impressions": 64,
+        "impressions": 55,
         "ctr": 0,
-        "position": 18.0
+        "position": 17.6
       }
     ],
     "striking_distance": [],
@@ -386,23 +386,23 @@
       {
         "country": "ind",
         "clicks": 3,
-        "impressions": 365,
-        "ctr": 0.82,
-        "position": 25.1
+        "impressions": 361,
+        "ctr": 0.83,
+        "position": 25.6
       }
     ],
     "top_country": {
       "country": "ind",
       "clicks": 3,
-      "impressions": 365,
-      "ctr": 0.82,
-      "position": 25.1
+      "impressions": 361,
+      "ctr": 0.83,
+      "position": 25.6
     }
   },
   "content_plan": [
     {
       "target": "/products/pearlora-bangles",
-      "why": "64 impressions but only 0% CTR",
+      "why": "55 impressions but only 0% CTR",
       "action": "Rewrite the title tag + meta description to match intent and add a hook. Impressions are there; the click isn't."
     }
   ],
@@ -413,25 +413,132 @@
     "recommendation": "1 sitemap(s) have errors \u2014 open Search Console \u2192 Sitemaps, fix, then resubmit."
   },
   "index": {
-    "requested": 2,
-    "inspected": 0,
-    "errors": 2,
+    "requested": 69,
+    "inspected": 27,
+    "errors": 42,
     "error_sample": "[SSL] record layer failure (_ssl.c:2581)",
     "error_samples": [
+      "[SSL] record layer failure (_ssl.c:2581)",
       "[SSL] record layer failure (_ssl.c:2581)",
       "[SSL] record layer failure (_ssl.c:2581)"
     ],
     "buckets": {
-      "indexed": [],
+      "indexed": [
+        "https://artificialjewellers.com/products/roselle-pendant-set",
+        "https://artificialjewellers.com/products/aurra-leaf-pendant-set",
+        "https://artificialjewellers.com/products/emerald-pearl-grace-bangle-set",
+        "https://artificialjewellers.com/products/pearl-radiance-bangle-pair",
+        "https://artificialjewellers.com/products/roselle-pearl-bloom-bangles",
+        "https://artificialjewellers.com/pages/shipping-policy",
+        "https://artificialjewellers.com/pages/refund-policy",
+        "https://artificialjewellers.com/collections/necklaces"
+      ],
       "fix": [],
       "junk-not-indexed": [],
       "canonical": [],
       "noindex": [],
-      "robots": [],
+      "robots": [
+        {
+          "url": "https://artificialjewellers.com/pages/contact",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/pages/jewellery-care",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/pages/track-order",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/pages/craftsmanship",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/collections/rings-bangles",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/collections/bracelets-sets",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/collections/earrings",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/collections/rings-bangles-1",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/collections/jewellery-sets",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/collections/kundan",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/collections/polki",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/collections/haath-phool",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/collections/anklets",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/blogs/notes-from-myna/jewellery-for-every-chapter-of-your-day",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/blogs/notes-from-myna/why-your-jewellery-tarnishes-and-exactly-how-to-stop-it",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        },
+        {
+          "url": "https://artificialjewellers.com/blogs/notes-from-myna/the-complete-bridal-jewellery-guide-for-every-ceremony",
+          "state": "Blocked by robots.txt",
+          "advice": "Blocked in robots.txt. Unblock if valuable."
+        }
+      ],
       "remove": [],
       "ok-skip": [],
-      "review": []
+      "review": [
+        {
+          "url": "https://artificialjewellers.com/products/pearl-ruby-pink-gold-bangles-set",
+          "state": "URL is unknown to Google",
+          "advice": "Review manually: URL is unknown to Google"
+        },
+        {
+          "url": "https://artificialjewellers.com/agents.md",
+          "state": "URL is unknown to Google",
+          "advice": "Review manually: URL is unknown to Google"
+        },
+        {
+          "url": "https://artificialjewellers.com/pages/kp-account",
+          "state": "URL is unknown to Google",
+          "advice": "Review manually: URL is unknown to Google"
+        }
+      ]
     },
-    "urls_found": 2
+    "urls_found": 69
   }
 }
